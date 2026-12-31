@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: Forgeward - Companion Sync
+## Title-esES: Forgeward · Buzón del Companion
+## Title-esMX: Forgeward · Buzón del Companion
+## Category: Forgeward
+## Group: ForeverLevelAI
+## IconTexture: Interface\AddOns\ForeverLevelAI\Media\Forgeward
+## Notes: Reads saved guidance from the desktop companion.
+## Notes-esES: Permite leer en Forgeward las sugerencias guardadas por la aplicación de escritorio.
+## Notes-esMX: Permite leer en Forgeward las sugerencias guardadas por la aplicación de escritorio.
+## Author: Forgeward Contributors
+## Version: 0.1.0
+## LoadOnDemand: 1
+## OptionalDeps: ForeverLevelAI
+
+Data.lua

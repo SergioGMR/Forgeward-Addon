@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: Forgeward - English (enUS)
+## Title-esES: Forgeward · Inglés (enUS)
+## Title-esMX: Forgeward · Inglés (enUS)
+## Category: Forgeward
+## Group: ForeverLevelAI
+## IconTexture: Interface\AddOns\ForeverLevelAI\Media\Forgeward
+## Notes: English interface, also used when the client language has no translation.
+## Notes-esES: Interfaz en inglés. Se usa también cuando falta el idioma del cliente.
+## Notes-esMX: Interfaz en inglés. Se usa también cuando falta el idioma del cliente.
+## Author: Forgeward Contributors
+## Version: 0.1.0
+## LoadOnDemand: 1
+## OptionalDeps: ForeverLevelAI
+
+Locale.lua

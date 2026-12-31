@@ -1,0 +1,369 @@
+FORGEWARD  ·  WoW Forever 1.60.1  ·  Windows x64
+
+INTERFAZ V5 EN PRUEBAS
+
+Abre /fw o /forgeward. En Editar HUD, selecciona Isla o Listado para mover, bloquear,
+escalar y configurar la visibilidad de cada pieza durante el combate.
+Abre /fw ajustes para configurar módulos, precios y sincronización.
+Para recuperar el panel anterior, escribe /fw clasico y luego /reload.
+Para volver a V5, escribe /fw v5 y luego /reload.
+
+La ruta comprueba los 12 oficios de tu personaje antes de recomendar
+misiones con requisito conocido. Pulsa Ctrl+K en Forgeward y busca #3379
+para ver un ejemplo de Sastrería 230. Puedes consultar la ficha aunque
+te falte el oficio. Las misiones aceptadas se conservan en el diario.
+
+En /fw mazmorras elige entre 35 mazmorras y alas. Puedes filtrar por
+nivel o por misiones en el diario. /fw zf sigue abriendo Zul’Farrak.
+El banderín muestra las misiones exclusivas de tu facción. Recogida indica
+el primer paso de cada cadena pendiente. En Misiones, el azul indica que
+está en el diario, el dorado que puedes entregarla y el verde que ya la
+entregaste. Ocultar entregadas conserva el recuento. El acceso marcado
+puede ser la boca de una cueva o el patio exterior. La tecla de mapa
+conserva su función habitual si el cliente no aporta un plano compatible.
+
+En Oficios, el clic derecho en una fila del recetario permite elegir la
+cantidad. /fw listas abre los pedidos y /fw compras muestra materiales.
+En Oficios > Listas, pulsa Eliminar en la lista activa o archivada. Revisa
+el nombre y los objetivos antes de confirmar. Deshacer recupera la última
+lista hasta que elimines otra, recargues la interfaz o cierres la sesión.
+Los materiales pendientes de recibir por correo se conservan.
+En Producción, abre Gestionar para fijar la compra al HUD. Anota únicamente
+compras y fabricaciones confirmadas. Al recibir el correo confirma la
+cantidad recogida. Revisa las existencias antes de gastar oro.
+
+Con la subasta abierta, pulsa Mis listas junto a Volver a Forgeward. Si no
+hay materiales pendientes, el botón se llama Abrir listas. Cierra el
+panel de Forgeward para recuperar el lateral de la subasta.
+Guardar búsqueda visible lee un resultado completo que hayas abierto.
+Escaneo completo solicita una sola lectura. Mantén abierta la subasta
+hasta que termine. Interrumpir descarta la lectura en curso. Los datos
+incompletos no sustituyen los precios guardados. La espera de 15 minutos
+se cuenta desde la solicitud. Evita escanear con otro addon a la vez.
+
+INSTALACIÓN CON CURSEFORGE
+
+El gestor instala y actualiza 11 carpetas. El buzón del Companion es opcional.
+Con el juego cerrado, extrae -Companion-Sync.zip en Interface\AddOns solo
+si no existe ForeverLevelAI_Sync. Conserva esa carpeta al actualizar.
+
+PRIMERA INSTALACIÓN MANUAL
+
+1. Cierra el juego. Extrae el ZIP terminado en -Addon.zip dentro de
+   World of Warcraft\_forever_\Interface\AddOns. Deben quedar 12 carpetas
+   directamente bajo AddOns, entre ellas ForeverLevelAI, ForeverLevelAI_Sync
+   y las siete carpetas de misiones Q01 a Q07. En AddOns, pulsa la flecha
+   de Forgeward para ver los 12 módulos. Comprueba que
+   estén activados. Plegar el grupo conserva las casillas.
+
+2. Entra con tu personaje, espera a que se dibuje la ruta y escribe /reload.
+   Para abrir o cerrar el panel pulsa la brújula de Ruta Forgeward, la del
+   minimapa o escribe /fw. Puedes usar el addon sin el companion.
+
+   La del minimapa aparece abajo a la izquierda. Arrástrala por el borde fuera de
+   combate para moverla. La posición se guarda para la cuenta. Para ocultarla
+   o mostrarla usa /fw minimap hide o /fw minimap show. Si la pierdes,
+   /fw minimap reset la devuelve a su posición inicial.
+
+3. Ejecuta el instalador Win64-Setup.exe o extrae todo el ZIP Win64-Portable
+   y abre Forgeward.exe. La versión sin instalador también guarda los
+   ajustes y la crónica en %LOCALAPPDATA%\ForeverLevelingAI. Conserva la
+   carpeta data junto al ejecutable. El companion necesita WebView2.
+
+4. Al abrirlo por primera vez, pulsa Elegir carpeta y elige _forever_, la
+   que contiene WTF e Interface. Después pulsa Usar junto a tu cuenta. En
+   unos segundos aparece tu personaje, abajo a la izquierda.
+
+5. En Ruta → Estrategia, elige un estilo y pulsa Usar en el juego. Vuelve
+   al mismo personaje y escribe /reload para recibirla. El Companion
+   abierto lee solo cada guardado nuevo. La línea que hay bajo Sincronizar
+   dice de cuándo son los datos y qué hacer si falta algo.
+
+ACTUALIZACIÓN
+
+Si ya tienes ForeverLevelAI_Sync, usa el ZIP terminado en -Addon-Update.zip
+con el juego cerrado. Combina sus 12 carpetas con las que ya hay en
+AddOns. En ForeverLevelAI_Sync se actualiza solo el archivo .toc.
+Conserva esa carpeta con tu Data.lua. El ZIP de actualización lo omite.
+
+El Companion migra la crónica a SQLite v4. Usa el Companion y Forgeward-MCP.exe
+de esta misma entrega. Las versiones anteriores rechazan el esquema nuevo.
+
+RUTA EN EL MAPA
+
+Pulsa M. El tramo dorado va desde tu posición hasta el primer paso.
+Las líneas turquesa unen pasos consecutivos. Los números corresponden
+a la ruta del HUD. Pasa el ratón por ellos para ver la acción y el punto
+exacto. Los tramos son rectos y pueden atravesar obstáculos. La línea se
+interrumpe cuando falta una ubicación o queda fuera del mapa visible.
+Usa /fw mapa ocultar o /fw mapa mostrar para cambiar la visibilidad.
+El minimapa muestra la dirección en dorado y los pasos cercanos en
+turquesa. Si el primer destino queda fuera del radio, aparece una flecha
+en el borde. Ajustes → General → Ruta en el minimapa permite ocultar solo
+esa capa para el personaje. La brújula de Forgeward se configura por separado.
+
+ACCESOS DESDE EL PANEL
+
+Pulsa Ctrl+K, escribe una sección, nombre o #ID y pulsa Intro. Puedes
+escribir cronica sin tilde para abrir Ruta → Crónica, ver la actividad
+con la hora de cada evento y consultar por separado las entregas y los
+cambios de ruta.
+
+En Ruta → Ahora, Ver entregas abre la lista de misiones listas para
+entregar. Saltar paso solo afecta a esta sesión. Excluir en la tarjeta y
+Excluir misión en Ruta → Pasos dejan esa misión fuera de los próximos
+planes de este personaje. Puedes recuperarla desde Ruta → Evitar.
+Si aún no te ofrecen una misión, pulsa No me la dan en la tarjeta o en
+el menú ··· de su fila. También puedes usar Opciones de ruta en Cadenas.
+Forgeward la recupera cuando veas la oferta del PNJ o aceptes la misión.
+Puedes quitar la pausa antes desde Ruta → Evitar. Ni la pausa ni la
+exclusión abandonan misiones del diario.
+
+Si Forever Guide ya está activo, Explorar muestra primero las criaturas de
+tu zona. Filtra por nombre, zona o #ID y pulsa Ver puntos si hay varias
+ubicaciones. Guiarme marca el destino en el mapa y la flecha de Forgeward.
+Los puntos indican dónde podría aparecer la criatura. Retomar ruta
+devuelve la flecha a tu ruta. Las filas de ejemplo se identifican y
+no activan la guía.
+
+BUSCAR MEJORAS EN EL COMPANION
+
+Con el addon actualizado, entra en el juego y espera a que se cargue el
+equipo. Escribe /reload. En el Companion abre Personaje → Mejoras. La
+lista se actualiza sola con cada guardado y funciona sin IA ni claves de
+Battle.net.
+
+Elige un filtro, una ranura o un origen. Comparar detalla los cambios.
+Mejora significa que no hay pérdidas conocidas. Mixta indica qué
+sacrificas. Revisar efectos requiere consultar la descripción del juego.
+Los puntos se estiman con pesos de ejemplo de tu clase y nivel. Las
+fuentes de botín son orientativas. No se equipa ni compra nada. En
+Personaje → Equipo están las 19 ranuras, con las que tienen algo mejor.
+
+Si pides mejoras en Entrenador → Chat, pulsa Ver las n en Mejoras bajo la
+respuesta. El filtro Del chat reúne las piezas de varias consultas. Ver la
+respuesta del Entrenador, dentro de Comparar, te lleva al mensaje durante
+la sesión. Las que no se pueden comparar van al final, con Sin comparar.
+
+WebView2 guarda hasta 64 identificadores de piezas comparadas por
+personaje y cuenta. Al volver a abrir el Companion se destacan las que
+siguen en el informe. Del chat → Quitar marcas vacía esa lista y conserva
+el chat.
+
+En el chat, en Personaje y en la revisión de Battle.net, pasa el ratón
+sobre el nombre de una pieza o selecciónala con Tab. El color indica la
+rareza. La ficha muestra los atributos conocidos y, si hay una
+comparación, los cambios frente a tu equipo. Esc cierra la ficha. Las
+bonificaciones aleatorias dependen de la variante leída en el juego.
+Puedes pegar un enlace de Wowhead para Forever, incluso si termina en
+&xml, en una pregunta al entrenador. El Companion identifica la pieza en
+su catálogo local. La pregunta se envía a la IA que has elegido.
+
+Al abrir estas páginas, el Companion usa los nombres del juego y descarga
+los diccionarios que falten de WoWSims y, para el cliente en español, de
+Wago.tools. Ocupan unos 10 MB en %LOCALAPPDATA%\ForeverLevelingAI y se
+pueden usar sin conexión. Si falla la descarga, pulsa Completar nombres en
+Personaje → Mejoras. La descarga no envía información del personaje. Al
+preguntar al entrenador, la IA recibe hasta seis comparaciones de equipo
+como parte del contexto.
+
+EQUIPO Y MISIONES DE MAZMORRA
+
+Escribe /fw equipo o entra en Personaje → Equipo. Arrastra el personaje
+para girarlo y pulsa Centrar para verlo de frente. El addon compara lo
+que llevas con tus bolsas, las misiones y el catálogo local de WoW Forever.
+Funciona sin el Companion y no utiliza sugerencias del chat.
+
+Pulsa la rama sobre tu personaje, o abre Personaje → Talentos, para ver
+los talentos activos y los pesos de los atributos. La rama con más puntos
+determina el perfil. Si hay empate o faltan datos, verás Perfil general.
+Los puntos estiman la utilidad de la pieza al subir de nivel. Los efectos
+especiales requieren revisión.
+
+El signo ! marca piezas con nivel de objeto al menos diez niveles inferior
+al tuyo. El + indica una mejora estimada sin pérdidas conocidas. El signo
+± señala que una alternativa gana puntos a costa de algún atributo.
+
+Pasa el ratón sobre una ranura para comparar a la derecha los atributos.
+Cambio indica la diferencia y Puntos cuánto aporta a tu perfil. Pulsa la
+ranura para fijar la comparación y usa las flechas para ver otras opciones.
+Guardar en Deseos conserva la pieza para este personaje. Ver misión abre
+la ficha de una recompensa. El addon no equipa ni compra nada.
+
+Si una de tus profesiones permite fabricar la pieza, verás el estado de
+la receta y la habilidad requerida. Abre tu profesión sin filtros cuando
+te lo indique la ficha. Si ya llevas el patrón o lo has aprendido, el
+addon oculta el botón Ir al vendedor. Pasa el ratón sobre la receta para
+ver los materiales, las cantidades disponibles y el coste estimado. El
+cálculo usa precios guardados y excluye el coste del patrón. Mantén Mayús
+al pasar el ratón para consultar la ficha original del patrón.
+
+Para abrir una receta aprendida, pulsa su fila o Abrir en Oficios →
+Recetas, dentro de Recetario, el libro del oficio o Catálogo. En
+Personaje → Equipo, fija la comparación y pulsa Abrir Peletería o el
+botón del oficio correspondiente.
+Fuera de combate, Forgeward abre el oficio y busca el nombre de la receta.
+Con Blizzard o DaylightUI, la selecciona y recupera la búsqueda anterior
+al cerrar si el filtro sigue intacto. Con TradeSkillMaster, espera al
+oficio y rellena Buscar patrones. TSM gestiona la selección y el filtro.
+Comprueba la receta si hay varias coincidencias. Solo tú pulsas Crear.
+
+Pulsa una mejora y elige Ir al vendedor para marcar su ubicación en el
+mapa y guiarte con la flecha. Si hay varios destinos, el contador permite
+recorrerlos. Comprueba los requisitos y las existencias antes de viajar.
+En otro continente verás la zona y el icono hasta que la flecha pueda
+señalar la dirección. Usa Quitar guía o Retomar ruta para volver al plan.
+
+Para cazadores se recomienda armadura de cuero y, desde el nivel 40 con
+la habilidad aprendida, de malla. En Bestias y Puntería cuenta el DPS del
+arma a distancia. El valor del intelecto depende también de los puntos que
+hayas invertido en el talento que lo convierte en poder de ataque.
+
+Las misiones de mazmorra aceptadas siguen en el diario. Puedes consultarlas
+en Mazmorras → Misiones y en las aceptadas fuera de la ruta del HUD. El
+planificador en solitario espera a que cumplas los requisitos de sus
+continuaciones. El Companion etiqueta también las rutas antiguas conocidas.
+
+OFICIOS EN EL COMPANION
+
+Abre Oficios. El resumen dice qué hacer con cada profesión, y cada una
+tiene su pestaña con una propuesta para llegar al máximo de su rango:
+Pasos, Materiales del plan y Avisos, con el oro que llevar. En Minería,
+Herboristería, Desollar y Pesca verás lo que más vale recoger con tu
+habilidad.
+
+Los precios salen del addon TradeSkillMaster y de su programa de
+escritorio. Las cifras son estimadas. Forgeward no compra ni fabrica nada. Los
+avisos en amarillo dicen si un precio falta o es viejo y por qué se para
+la ruta. Abre una vez la ventana de tu oficio para que se anoten tus
+recetas. Después de subir o de aprender una receta, escribe /reload.
+
+La primera vez que abres Oficios o Entrenador con un personaje se
+descargan unos 12 MB de tablas de recetas y recolección. Si la descarga
+falla, el resto funciona igual y se repite al entrar otra vez.
+
+ENTRENADOR OPCIONAL
+
+Abre Ajustes → Entrenador IA. Elige la IA que responde, escribe la clave
+si hace falta y pulsa Guardar. Para un modelo en tu equipo elige LM Studio
+u Ollama: puedes guardar sin modelo y elegirlo después en la lista. El
+paquete no incluye modelos ni claves. Al preguntar a un servicio externo,
+le envías la consulta y datos del personaje. El servicio puede cobrar por
+el uso.
+
+CONSULTAS DESDE EL CHAT
+
+Mantén Forgeward.exe, Forgeward-MCP.exe y la carpeta data juntos.
+
+Con Claude Code como IA que responde, pulsa Activar consultas bajo la
+pregunta del chat. Entonces puedes preguntar «¿Qué mejoras para los
+hombros tengo en las bolsas y en qué misiones encuentro otras?». Para
+actualizar el inventario, escribe /reload en el juego. Detalles, bajo cada
+respuesta, dice cuántas consultas hizo Claude al informe y al compendio.
+
+También puedes activarlas en Ajustes → Entrenador IA, en Quién puede leer
+tus datos. Funcionan sin ventana hasta que pulses Desactivar o cierres el
+Companion. Si se cierran solas, actívalas otra vez. Solo gestiona su
+propio proceso.
+
+Activar las consultas no pregunta al modelo. Al preguntar, Claude Code
+puede usar seis herramientas de lectura y recibe los datos que consulte.
+Cada pregunta admite hasta cinco rondas del modelo y dieciséis consultas
+al MCP. Varias consultas en paralelo caben en una ronda. Si se alcanza el
+límite, pregunta por una sola ranura, misión o zona en el mismo chat.
+
+Si falla la conexión, revisa la sesión de Claude Code, actualízalo y pulsa
+Probar. En Más opciones, Probar consultas comprueba las herramientas.
+Puedes desactivarlas para seguir con el chat básico.
+
+USAR TUS DATOS EN OTRO PROGRAMA (OPCIONAL)
+
+1. Deja los archivos en una carpeta estable. En Ajustes → Entrenador IA,
+   en Quién puede leer tus datos, pulsa Instalar en la fila de Claude Code
+   o en la de Codex. Para usarlo solo en el chat, omite este paso.
+2. Abre una sesión nueva de ese programa. El registro forever-leveling
+   permite que inicie su propio proceso cuando lo necesite, incluso con el
+   Companion cerrado. Se aplica a todos los proyectos de ese usuario.
+   Puede consultar el personaje activo y su crónica y dejarte propuestas
+   para revisar.
+3. Para retirarlo pulsa Quitar en su fila y confirma. Si moviste los
+   archivos, pulsa Quitar la otra y vuelve a instalar. Se respetan los
+   ajustes personalizados.
+
+PASAR UNA PROPUESTA AL JUEGO
+
+En Entrenador → Chat puedes pedir una lista de misiones. El chat
+interpreta el formato Markdown. Las dos opciones aprovechan la respuesta
+que ya has recibido.
+
+Para leerla sin recargar, pulsa Copiar para el juego. Si aparece un campo
+con el código, selecciónalo y pulsa Ctrl+C. Con ese personaje escribe
+/fw import, pega con Ctrl+V y pulsa Intro. La última copia se mantiene
+en /fw coach hasta que recargues o cambies de personaje. Es de solo
+lectura.
+
+Para guardarla en el buzón o revisar cambios de ruta sigue estos pasos.
+
+1. Pulsa Enviar al addon. Si indica Preparado en el buzón, ya hay un
+   consejo guardado, y Enviar la respuesta completa añade el texto del
+   chat. Caben hasta 24.000 caracteres por envío y cinco consejos en el
+   buzón.
+2. Entra con el personaje indicado y escribe /reload. Un punto turquesa
+   en la brújula señala una propuesta nueva. Haz clic izquierdo o escribe
+   /fw para revisarla. El clic derecho o /fw coach abre la lista completa.
+   Enviar una propuesta o recargar el juego no modifica tus prioridades.
+3. Si la tarjeta propone cambios, verás los valores actuales y los nuevos.
+   Pulsa Aplicar a la ruta en el juego para aceptar solo esa propuesta.
+   Las prioridades afectan a la cuenta. Puedes cerrar la tarjeta y decidir
+   más tarde. Los consejos de texto son solo de lectura.
+4. Si quieres restaurar las prioridades anteriores, pulsa Deshacer cambios
+   o escribe /fw route undo con el mismo personaje, fuera de combate y
+   antes de volver a editar la estrategia.
+
+En ambos casos, Ver pasos conserva el orden del chat. Pulsa Leer paso para
+ver todas las notas y usa Anterior y Siguiente para recorrer la guía. Si
+hay una misión reconocida, Detalles abre su ficha y Volver al paso recupera
+la lectura. Volver a los pasos muestra la página actual. Volver al consejo
+recupera la respuesta completa, incluidas las tablas por filas.
+
+Las propuestas de otros programas se revisan en Entrenador → Propuestas.
+Para configurar otros clientes usa la ruta completa a Forgeward-MCP.exe con el
+argumento --stdio.
+
+BATTLE.NET OPCIONAL
+
+En Ajustes → Battle.net, guarda el ID y el secreto de una aplicación de
+desarrollador. Nunca introduzcas tu contraseña del juego. Pulsa Revisar
+misiones y equipo, mira el resultado, envía las sugerencias al addon y
+escribe /reload. Esta función experimental puede tener datos incompletos.
+Sus sugerencias caducan en 24 horas o al subir de nivel. Retirar las
+sugerencias enviadas las quita sin borrar los consejos del entrenador.
+
+Para comprobar la cobertura de una zona, abre Comparar misiones por zona,
+pulsa Consultar zonas, escribe #16591 para elegir Riverglades y pulsa
+Comparar. También puedes buscar la zona por nombre y filtrar las misiones
+por título o por número, por ejemplo #95331. Funciona sin exportar un
+personaje. No modifica la ruta. Los datos sin nivel se muestran por
+separado.
+
+Borra la búsqueda para ver Todas las zonas. Esta opción hace una consulta
+por zona. Puedes cancelar y reanudar la comparación durante los 30 minutos
+siguientes a la carga del índice. Actualizar zonas inicia una consulta
+nueva. Si alguna zona no responde, el informe avisa de que la comparación
+es parcial.
+
+SI FALTA ALGO
+
+- Sin cuentas. Comprueba que has elegido la carpeta del cliente correcto,
+  que ForeverLevelAI está activo y que has hecho /reload con el personaje.
+- Sin XP/h. Juega al menos un minuto antes de guardar con /reload.
+- En tus bolsas. El objeto indicado inicia la misión. Úsalo desde el
+  inventario. Al aceptar, la guía pasará a los objetivos que conozca.
+- Sin ubicación. Algunos objetivos carecen de coordenadas verificadas.
+  Los registros de ejemplo aparecen identificados en la interfaz.
+- Si no llega la estrategia, comprueba que existe ForeverLevelAI_Sync y
+  que estás en el personaje que figura en el companion.
+
+Los binarios de esta compilación no llevan firma digital. SHA256SUMS.txt
+contiene las sumas de los archivos de la entrega. Consulta LICENSE.txt y
+NOTICE.md para conocer la licencia y la procedencia de los datos.

@@ -1,0 +1,83 @@
+## Interface: 16001
+## Title: Forgeward
+## Category: Forgeward
+## Group: ForeverLevelAI
+## IconTexture: Interface\AddOns\ForeverLevelAI\Media\Forgeward
+## Notes: Plan your route, compare gear and check professions. Open the guide with /forgeward.
+## Notes-esES: Planifica tu ruta, compara equipo y consulta tus profesiones. Abre la guía con /forgeward.
+## Notes-esMX: Planifica tu ruta, compara equipo y consulta tus profesiones. Abre la guía con /forgeward.
+## Author: Forgeward Contributors
+## X-Credits: Data from ForeverDB.net (https://foreverdb.net) | SkillUp Forever via Gathercraft | What's Training? | Polestar forever-db. See NOTICE.txt.
+## Version: 0.1.0
+## SavedVariables: ForeverLevelAIDB
+## SavedVariablesPerCharacter: ForeverLevelAICharDB
+## OptionalDeps: ShortestPathForever, TomTom, Questie, Auctionator, ForeverLFG, LayerSwap, DaylightUI, ForeverLevelingGuide, TradeSkillMaster
+
+Core/Sanitize.lua
+Core/Names.lua
+Core/RealFirst.lua
+Core/Geo.lua
+Core/Collect.lua
+Core/Sync.lua
+Core/Prices.lua
+Core/Trades.lua
+Data/Recipes.lua
+Data/RecipeVendors.lua
+Core/Crafting.lua
+Core/Production.lua
+Core/FullScan.lua
+Data/PetTraining.lua
+Core/PetTraining.lua
+Data/ClassGuide.lua
+Core/Guide.lua
+Core/Rewards.lua
+Core/Library.lua
+Travel/Router.lua
+Engine/Graph.lua
+Engine/Cluster.lua
+Engine/GearValue.lua
+Data/GearTalents.lua
+Engine/GearProfiles.lua
+Engine/GearAdvisor.lua
+Data/GearSources.lua
+Data/Catalog.lua
+Engine/GearReview.lua
+Engine/GearRecipes.lua
+Engine/DungeonPrep.lua
+Engine/InstanceGuide.lua
+Engine/ProfessionSolver.lua
+Engine/Learner.lua
+Engine/Episodes.lua
+Engine/Solver.lua
+Utilities/QuestSparkles.lua
+Utilities/QuestDialogHelper.lua
+Utilities/MonsterEmoteFix.lua
+UI/Skin.lua
+UI/SkinDaylight.lua
+UI/Icons.lua
+UI/Nav.lua
+UI/EntityFirewall.lua
+UI/HUD.lua
+UI/Why.lua
+UI/Arrow.lua
+UI/MapPins.lua
+UI/RecipeLink.lua
+UI/RecipeBook.lua
+UI/PetBook.lua
+UI/ClassBook.lua
+Data/Rares.lua
+UI/RareBook.lua
+UI/Prices.lua
+UI/Details.lua
+UI/Gear.lua
+UI/Shell.lua
+UI/V5.lua
+Travel/Departures.lua
+Travel/Itinerary.lua
+Travel/Journey.lua
+UI/Journey.lua
+UI/Expedition.lua
+UI/Workshop.lua
+UI/Context.lua
+UI/Minimap.lua
+Init.lua

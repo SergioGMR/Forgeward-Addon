@@ -1,0 +1,32 @@
+Forever Leveling AI - Compendium data notice
+=============================================
+
+The release contains only records from the credited datasets. Development fixtures are excluded.
+The quest bodies are split by level band into the load-on-demand addons ForeverLevelAI_Compendium_Q01
+and following, each with its own notice.
+
+Because it includes GPL-3.0-only data, this folder is distributed under the terms of the GNU
+General Public License version 3 (GPL-3.0-only). The project code itself is GPL-3.0-or-later.
+
+No Blizzard text is included: names, quest titles and objective lines were removed. The addon
+reads them from the game client at runtime.
+
+1. Polestar forever-db (GPL-3.0-only)
+-------------------------------------
+Quest data from Polestar forever-db (https://github.com/fitzforge/polestar/tree/39d1f85f3148a91fd192e260e40a9327a10eb89a/forever-db),
+data version 2026.12.1, client build 1.60.1.71346, licensed GPL-3.0-only.
+Tables used: quest, quest_start, quest_end, quest_objective, quest_prereq, spawn, ui_map, item_source.
+Changes: spawn positions converted from world coordinates to map percentages, objectives reduced
+to kind/target/count plus up to 4 map points picked from their spawns, and Blizzard's names,
+titles and objective text removed.
+forever-db credits its own upstream sources in https://github.com/fitzforge/polestar/blob/39d1f85f3148a91fd192e260e40a9327a10eb89a/forever-db/NOTICE.md
+
+2. EG Link (CC BY 4.0)
+----------------------
+Data from Efficient Games (https://efficient.games), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Source: https://github.com/JIVESCORP/eg-link-output-wowf, commit 8606e683609839099cd160a81d145d4d1148c3db, file data/wowf/1.60.1.70888/flights.json.
+Changes: flight-master node ids, route hops, costs, median flight times and arrival coordinates were
+extracted; names were removed.
+
+Modified by the Forever Leveling AI ETL (packages/etl): 2026-12-14.
+Source locks: forever-db 2026-12-14, EG Link 2026-11-30.

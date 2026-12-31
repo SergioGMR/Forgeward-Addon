@@ -1,0 +1,24 @@
+## Interface: 16001
+## Title: Forgeward - Compendium
+## Title-esES: Forgeward · Compendio
+## Title-esMX: Forgeward · Compendio
+## Category: Forgeward
+## Group: ForeverLevelAI
+## IconTexture: Interface\AddOns\ForeverLevelAI\Media\Forgeward
+## Notes: Sourced quests and flight paths. See NOTICE.txt.
+## Notes-esES: Misiones y rutas de vuelo con fuente. Ver NOTICE.txt.
+## Notes-esMX: Misiones y rutas de vuelo con fuente. Ver NOTICE.txt.
+## Author: Forgeward Contributors
+## Version: 0.1.0
+## LoadOnDemand: 1
+## OptionalDeps: ForeverLevelAI
+
+Data/Dungeons.lua
+Data/Quests.lua
+Data/Items.lua
+Data/Professions.lua
+Data/Classes.lua
+Data/Economy.lua
+Data/BooksAndRares.lua
+Data/SpecWeights.lua
+Compendium.lua

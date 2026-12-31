@@ -1,0 +1,5 @@
+*.tga binary
+*.ttf binary
+*.blp binary
+# Fixtures are byte-exact test data (real client CRLF, FLAI1 text): never convert line endings.
+fixtures/** -text

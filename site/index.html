@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forgeward · Addon y Companion para WoW Forever</title>
+<meta name="description" content="Planifica rutas de misiones, prepara mazmorras y organiza tus oficios en WoW Forever. Descarga el addon Forgeward y el Companion opcional para Windows.">
+<meta name="theme-color" content="#090f14">
+<link rel="icon" href="assets/Forgeward-400.png">
+<link rel="preload" href="assets/hero.jpg" as="image">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+ <symbol id="next" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+ <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M10 8.5v7l5.5-3.5z" fill="currentColor" stroke-width="1"/></symbol>
+ <symbol id="desktop" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M12 17v4m-5 0h10"/></symbol>
+ <symbol id="swords" viewBox="0 0 24 24"><path d="M3 3l4 1 11 11-3 3L4 7zM14 19l5-5m-2.5 2.5L21 21M14 8l4-4 3-1-1 4-4 4M9 14l-6 7m2-7 5 5"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+</svg>
+<header><div class="wrap bar">
+ <a href="#top" class="brand"><img src="assets/Forgeward-400.png" width="44" height="44" alt="">Forgeward</a>
+ <nav id="nav"><a href="#top" data-en="Home">Inicio</a><a href="#addon">Addon</a><a href="#companion">Companion</a><a href="#install" data-en="Installation">Instalación</a><a href="#faq" data-en="FAQ">Preguntas</a></nav>
+ <div class="tools"><button id="lang" aria-label="Switch to English"><svg><use href="#globe"/></svg><span>ES</span><span class="switch">EN</span></button>
+ <a href="#downloads" class="btn outline"><svg><use href="#down"/></svg><span data-en="Downloads">Descargas</span></a>
+ <button id="menu" aria-label="Menú" aria-controls="nav" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button></div>
+</div></header>
+<main>
+<section class="hero">
+ <div class="wrap">
+  <div class="kicker"><i></i>World of Warcraft Forever</div>
+  <h1><span data-en="Forge your">Forja tu</span> <span class="gold" data-en="own path.">camino.</span></h1>
+  <p data-en="Follow your quest route, gear up for dungeons and plan your crafts. Forgeward guides you in game and on your desktop.">Sigue tu ruta de misiones, prepara mazmorras y organiza tus oficios. Forgeward te guía dentro del juego y desde tu escritorio.</p>
+  <div class="actions"><a class="btn primary" href="#downloads"><svg><use href="#down"/></svg><span data-en="Get Forgeward">Descargar Forgeward</span></a>
+  <button class="btn ghost" data-gallery="0"><svg><use href="#play"/></svg><span data-en="See it in action">Ver en acción</span></button></div>
+  <div class="meta"><span data-en="Free">Gratis</span><b>✦</b><span data-en="Open source · GPLv3">Código abierto · GPLv3</span><b>✦</b>WoW Forever 1.60.1</div>
+ </div>
+ <div class="break"><a href="#products" aria-label="Addon &amp; Companion"><svg viewBox="0 0 60 60"><path d="M30 3l6 21 21 6-21 6-6 21-6-21-21-6 21-6z" fill="#12171b"/><path d="M30 10v40l4-20zm-20 20h40l-20 4z" fill="currentColor"/><circle cx="30" cy="30" r="16"/></svg></a></div>
+</section>
+<section class="wrap products" id="products" aria-label="Forgeward">
+ <article id="addon">
+  <div class="kicker"><svg><use href="#swords"/></svg><span data-en="In game">En el juego</span></div>
+  <h2>Addon</h2>
+  <p data-en="Find your next objective on the map and see which quests to pick up before each dungeon.">Encuentra tu próximo objetivo en el mapa y las misiones que te faltan antes de cada mazmorra.</p>
+  <button data-gallery="0"><span data-en="Explore the addon">Explorar el addon</span><svg><use href="#next"/></svg></button>
+ </article>
+ <article id="companion">
+  <div class="kicker"><svg><use href="#desktop"/></svg>Windows x64</div>
+  <h2>Companion</h2>
+  <p data-en="Review your progress, compare gear and adjust your strategy with an optional AI coach.">Revisa tu progreso, compara equipo y ajusta tu estrategia con un entrenador de IA opcional.</p>
+  <button data-gallery="3"><span data-en="Explore Companion">Explorar Companion</span><svg><use href="#next"/></svg></button>
+ </article>
+</section>
+<section id="downloads" class="wrap split">
+ <div>
+ <div class="kicker"><i></i>Forgeward · v0.1.0</div>
+ <h2 data-en="Downloads">Descargas</h2>
+ <p data-en="Start with the addon. It works on its own, without an account, AI or a desktop app.">Empieza con el addon. Funciona por sí solo, sin cuenta adicional, IA ni aplicación de escritorio.</p>
+ <div id="files"></div>
+ <p class="note" data-en="Windows builds are unsigned. The manual update preserves your existing Companion inbox.">Las versiones de Windows no están firmadas. La actualización manual conserva tu buzón del Companion.</p>
+ </div>
+ <div id="install">
+ <div class="kicker"><i></i><span data-en="Quick start">Primeros pasos</span></div>
+ <h2 data-en="Installation">Instalación</h2>
+ <div class="tabs"><button class="chosen" data-tab="addon">Addon</button><button data-tab="companion">Companion</button></div>
+ <ol id="instructions"></ol>
+ </div>
+</section>
+<section id="faq" class="wrap">
+ <h2 data-en="Frequently asked questions">Preguntas frecuentes</h2>
+ <details><summary data-en="Do I need AI or an API key?">¿Necesito IA o una clave de API?</summary><p data-en="No. The addon plans routes locally. The optional coach in Companion can use an existing Claude Code session. Only use it if you want to share your question and relevant character data with the selected provider.">No. El addon calcula la ruta localmente. El entrenador opcional del Companion puede usar tu sesión de Claude Code. Al consultarlo, compartes tu pregunta y los datos relevantes del personaje con el proveedor elegido.</p></details>
+ <details><summary data-en="Which version of WoW does it support?">¿Con qué versión de WoW funciona?</summary><p data-en="Forgeward is designed for WoW Forever 1.60.1 (Interface 16001). The addon supports English and Spanish.">Forgeward está diseñado para WoW Forever 1.60.1 (Interface 16001). El addon está disponible en español e inglés.</p></details>
+ <details><summary data-en="How do I update without losing my settings?">¿Cómo actualizo sin perder mis ajustes?</summary><p data-en="Back up WTF and Interface/AddOns. For a full manual installation, merge the manual update into AddOns. Keep the ForeverLevelAI folder names and your ForeverLevelAI_Sync/Data.lua inbox.">Haz una copia de WTF e Interface/AddOns. Si instalaste el ZIP completo, combina la actualización manual con AddOns. Conserva los nombres de las carpetas ForeverLevelAI y el buzón ForeverLevelAI_Sync/Data.lua.</p></details>
+ <details><summary data-en="When does my character update?">¿Cuándo se actualiza mi personaje?</summary><p data-en="WoW saves the character when you log out or run /reload. Companion reads the latest save from your selected account.">WoW guarda los datos al cerrar sesión o escribir /reload. El Companion lee el último guardado de la cuenta seleccionada.</p></details>
+</section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#top"><img src="assets/Forgeward-400.png" alt="" width="32" height="32">Forgeward</a><span data-en="Independent community project for WoW Forever.">Proyecto independiente de la comunidad de WoW Forever.</span><a href="#top" data-en="Back to top ↑">Volver arriba ↑</a></div></footer>
+<dialog id="gallery" aria-labelledby="caption"><div class="gallerybar"><span id="caption"></span><button id="exit" aria-label="Cerrar"><svg><use href="#close"/></svg></button></div><img id="shot" alt=""><div class="gallerybar"><button id="prev" aria-label="Anterior"><svg><use href="#next"/></svg></button><span id="count"></span><button id="forward" aria-label="Siguiente"><svg><use href="#next"/></svg></button></div></dialog>
+</body></html>

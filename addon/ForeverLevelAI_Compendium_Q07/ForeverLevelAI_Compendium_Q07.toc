@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: Forgeward - Quests 61-70
+## Title-esES: Forgeward · Misiones 61-70
+## Title-esMX: Forgeward · Misiones 61-70
+## Category: Forgeward
+## IconTexture: Interface\AddOns\ForeverLevelAI\Media\Forgeward
+## Notes: The compendium loads these quests (levels 61-70) as needed. Data from Polestar forever-db (GPL-3.0-only). See NOTICE.txt.
+## Notes-esES: El compendio carga estas misiones cuando las necesitas. Datos de Polestar forever-db (GPL-3.0-only). Ver NOTICE.txt.
+## Notes-esMX: El compendio carga estas misiones cuando las necesitas. Datos de Polestar forever-db (GPL-3.0-only). Ver NOTICE.txt.
+## Author: Forgeward Contributors
+## Version: 0.1.0
+## LoadOnDemand: 1
+## Dependencies: ForeverLevelAI_Compendium
+## Group: ForeverLevelAI
+
+Data/Quests.lua

@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+target/
+*.tsbuildinfo
+
+# SQLite transient files
+*.sqlite-wal
+*.sqlite-shm
+
+# Test coverage
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# ETL download cache (etl:fetch)
+.cache/
+
+# ETL staging dir (left only by a crashed etl:build)
+addon/.flai-stage/
+
+.env*
+*.dpapi
+*.sqlite*
+*.exe
+*.zip
+*.pem
+*.key
+config.json
+.claude.json
+.codex/
+site/downloads/
+companion/src-tauri/gen/

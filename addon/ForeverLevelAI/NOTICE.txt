@@ -1,0 +1,247 @@
+Forever Leveling AI  |  Pet training reference
+===============================================
+
+Data from ForeverDB.net (https://foreverdb.net)
+
+Data/PetTraining.lua includes a modified numerical extract from Data/Pets.lua
+in Hunter Forever 1.8.15 by Memarised. Copyright (C) 2026 ForeverDB.net.
+The data is licensed under GNU GPL version 3 with the additional attribution
+term in section 7(b). Keep the line starting "-- Data: ForeverDB.net
+(https://foreverdb.net)" in each file containing these data or adaptations
+and show the attribution above, including the link, in the work's credits
+and sources. See COPYING.txt for the license.
+
+The Classic fallback uses CMaNGOS classic-db, copyright (C) the CMaNGOS
+project and its contributors (https://github.com/cmangos/classic-db),
+under GNU GPL version 3. Creature and spell identifiers are from the game.
+World of Warcraft is a trademark of Blizzard Entertainment, Inc.
+
+Changes on 2026-12-25
+The editable Lua tables retain IDs, level requirements and a representative
+location for each potential teacher. Observed spell sets replace reports and
+Classic records. An observed location alone never confirms a taught rank.
+Names, descriptions and icons come from the client or its local cache.
+
+Change on 2026-12-28
+NPC 3619 was listed as level 1 in Redridge. Its level and location now come
+from Polestar forever-db 2026.12.1 (GPL-3.0-only, see below), npc.jsonl and
+spawn.jsonl.
+
+Cross-checks for generic spell IDs, pet levels and Classic reference animals
+https://db.icy-veins.com/wow-forever/spells/pet-ability/pet-generic/
+https://foreverspec.com/hunter-pets/
+https://www.wow-petopia.com/classic/abilities.php
+https://foreverbeasts.com/en/abilities/
+https://questing.wiki/wow-forever/spells/1755/
+https://www.wowhead.com/classic/guide/wow-classic-hunter-class-pet-trainer-locations
+https://guide.wow4ever.se/en/abilities/14919
+https://foreverbase.org/en/db/npc/10089/
+
+Additional spell / NPC associations cross-checked on 2026-12-25
+https://thesaltybobber.com/forever/hunter-pets/
+https://conquestcapped.com/guides/wow-forever/hunter-pet-abilities/
+https://foreverdb.net/guide/leveling-hunter
+These are community reports (source flag 1), separate from observed tames
+and from the provenance of each location. Locations come from the numeric
+ForeverDB.net index above. No text or images from the guides are included.
+
+Forever Leveling AI  |  Recipe reference
+=========================================
+
+Data/Recipes.lua was modified 2026-12-25 from Gathercraft 0.2.9
+Data/RecipeData.lua, copyright (C) 2026 pheenixlawl, GPL-3.0-or-later.
+https://github.com/pheenixlawl-ui/Gathercraft
+The recipe data originates in SkillUp Forever by Cillian Berragan
+(https://github.com/cjber/skillup-forever), GPL-3.0-or-later, using
+client tables, client hotfixes and CMaNGOS classic-db (see above).
+The projects' names are used for attribution only.
+
+The editable reference joins the numeric spell, product, yield, nonzero skill
+requirements, color thresholds and material counts per profession. It omits all item and
+spell names, guessed skill requirements, descriptions and game assets.
+
+Data/Recipes.lua and Data/RecipeVendors.lua, updated 2026-12-25, match
+teaching items, sources, trainers, map IDs and selected NPC positions
+in Gathercraft 0.2.9 (Data/RecipeSources.lua, AreaMaps.lua, Trainers.lua).
+Its source credits include SkillUp Forever (above) and the Questie team.
+Gathercraft credits QuestieDB's Forever data under GPLv3 with the Questie
+team's permission. QuestieDB also provides the dungeon entrances and area
+mapping in support/Forever/Zones. See their licenses and source files.
+https://github.com/Questie/QuestieDB
+https://github.com/Questie/Questie
+
+The recipe reward IDs, specialization quest NPC IDs and specialist
+trainer map coordinates use Polestar forever-db 2026.12.1, credited
+below. Coordinates are map percentages calculated from spawn.jsonl
+and ui_map.jsonl and rounded to two decimal places.
+Numeric vendor, currency and standing checks used Forever Leveling Guide
+5.15 by Andy. Spell, product and pattern ID checks used the 1.60.1.71619
+game data in Forever Flip 3.8.0, copyright (c) 2026 Forever Flip contributors
+(code GPL-3.0-only, see their NOTICE.md for separate data credits).
+https://github.com/ErorNya/ForeverFlip
+These addons are independent references. No runtime link, economic
+records, code or artwork from either is included.
+
+Additional cross-checks for the recipe source index
+https://www.wow-professions.com/forever/merchants-favor-durotar-supply-azeroth-commerce
+https://www.wow-professions.com/forever/npc/daniel-stitchsong
+https://www.wow-professions.com/forever/npc/pawani
+https://www.wow-professions.com/forever/npc/pexmit
+https://www.wow-professions.com/forever/leatherworking-trainers
+https://guildloot.de/en/item/forever/252910-pattern-stalkers-mail-sabatons/
+https://endgametools.com/en/wow-forever/items/252910
+https://wowfdb.com/professions/leatherworking/recipes/
+https://wowfdb.com/professions/blacksmithing/recipes/
+https://wowfdb.com/professions/engineering/recipes/
+https://wowfdb.com/professions/tailoring/recipes/
+https://outof.games/realms/forever/npcs/trainers/tailoring/
+https://foreverbase.org/en/db/npc/15293/
+https://www.wowhead.com/forever/npc=264797/aisarra-nightmeadow
+https://www.azebott.com/item/252896-pattern-stalkers-mail-boots
+https://foreverquestlog.com/items/252896/
+https://questing.wiki/wow-forever/quests/96026/
+
+The original addon code remains GPL-3.0-or-later. The combined distribution
+including the above data uses version 3 of the GNU GPL. It comes without
+any warranty, including merchantability or fitness for a particular purpose.
+
+Forever Leveling AI  |  Class and recipe indexes
+==================================================
+
+Data/ClassGuide.lua, modified 2026-12-25, indexes single-class quests in
+the sourced Polestar forever-db compendium (GPL-3.0-only, 2026.12.1).
+https://github.com/fitzforge/polestar/tree/39d1f85f3148a91fd192e260e40a9327a10eb89a/forever-db
+The index stores quest and starter IDs, race and faction restrictions,
+levels, start maps, single prerequisites, optional introductions and
+linear quest chains. Capital trainer coordinates were rounded from the
+same source's spawn.jsonl and ui_map.jsonl for unambiguous single spawns.
+The NPC roles and cities were cross-checked against the local Questie
+12.22.0 Forever class trainer list and Forever Leveling Guide 5.15. NPC
+5515 was also checked at https://www.foreverwiki.net/w/Einris_Brightspear/
+No third-party addon code or localized names are included.
+See ForeverLevelAI_Compendium/NOTICE.txt for full credits.
+
+What's Training? by Sveng (fusionpit), Forever data, modified 2026-12-25.
+https://github.com/fusionpit/WhatsTraining/tree/6cba25a8a9879e7f894774a1ef8aab114c4aab2e
+Data/ClassGuide.lua converts the nine Classes/Camelot spell-by-level
+tables to numeric spell, cost, level, talent and prerequisite indexes.
+Data/Recipes.lua matches Crafting/Recipes/Camelot on profession and
+spell. It adds missing skill requirements, teaching items and source
+categories. The original source tables and game text are not bundled.
+The licence below applies to these portions.
+
+MIT License
+
+Copyright (c) 2019
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Forever Leveling AI  |  Equipment sources
+=========================================
+
+Data/GearSources.lua is a numerical subset of the WoWSims Forever
+equipment index in data/forever-gear.json. Quest eligibility and reward
+links are derived from Polestar forever-db 2026.12.1 (GPL-3.0-only).
+Generated for the Gear panel by scripts/addon-gear-sources.mjs. Item names,
+icons and the attributes shown in comparisons are read from WoW.
+https://github.com/fitzforge/polestar/tree/39d1f85f3148a91fd192e260e40a9327a10eb89a/forever-db
+https://github.com/wowsims/forever/tree/fe8d17ea5a0b20e7a240739cdeaef6c820d7e201
+
+Data/GearTalents.lua uses numerical talent and spell identifiers from
+ui/sim/talents/trees. The leveling estimates in Engine/GearProfiles.lua
+use the relative priorities in ui/specs as a reference and include
+addon-specific adjustments. They do not run the simulator.
+https://github.com/wowsims/forever/tree/9cb908d22f83f4f351e417b5a84036f649efa7d7
+
+MIT License
+
+Copyright (c) 2022 wowsims team
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Data/Rares.lua (2026-12-26) uses Polestar forever-db 2026.12.1 under
+GPL-3.0-only. scripts/rare-index.mjs selects ranks 2 and 4 from npc.jsonl
+and maps spawn.jsonl points to a single non-continent ui_map.jsonl frame.
+No NPC names, timers or claims of current presence are included.
+https://github.com/fitzforge/polestar/tree/39d1f85f3148a91fd192e260e40a9327a10eb89a/forever-db
+Data/Catalog.lua indexes 38 WoWSims Forever item links for 13 creatures
+in area 1176 (same MIT source and revision as the equipment index).
+Data/Catalog.lua also derives 40 quest/item pairs from Polestar forever-db
+2026.12.1 (GPL-3.0-only, revision above), via the prerequisites of quest
+97286 and collection objectives. No book text or spawn points are copied.
+The same GPL-3.0-only source supplies the two librarian destinations
+(quest 79948, ui_map.jsonl) and the six supply camp roles and positions
+(npc.jsonl, spawn.jsonl and ui_map.jsonl, included in Data/Rares.lua).
+
+Travel/Departures.lua (2026-12-27) uses Polestar forever-db 2026.12.1
+(GPL-3.0-only, revision above). Creature positions are converted to
+percentages of the selected zone or city via ui_map.jsonl. Transport
+stops were checked against https://foreverwowmap.com/transport/ and
+direct flight links against https://wowfdb.com/zones/ (build 1.60.1.71619).
+Directions are original. Unconfirmed pass areas are map hints only.
+
+Quest professions (2026-12-30)
+Data/Catalog.lua stores numeric quest IDs, minimum ranks, spell checks
+and IDs pending confirmation from the client. The reference is edited
+for Forever. Quest text, guide steps and NPC names are omitted.
+AllTheThings, Forever data, MIT (notice below)
+https://github.com/ATTWoWAddon/AllTheThings/tree/ef98c848ed35d5b127dc2d3b9fd053dfc456b086/.contrib/.db/forever
+CMaNGOS classic-db, GPL-3.0, copyright the CMaNGOS contributors.
+Quest_template numbers from ClassicDB_1_12_1_z2815.sql.gz. See COPYING.txt.
+https://github.com/cmangos/classic-db/tree/c68b2b7a3a97381fc28310549fcd1949fffc32a9/Full_DB
+Numeric cross-checks include QuestieDB Forever 1.1.19 by the Questie team.
+https://github.com/Questie/QuestieDB/tree/406706f1feb5889460abeae028f288ff953b8122
+
+MIT License
+
+Copyright (c) 2026 AllTheThings WoW Addon
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

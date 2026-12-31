@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: Forgeward - Spanish (esES)
+## Title-esES: Forgeward · Español (esES)
+## Title-esMX: Forgeward · Español (esES)
+## Category: Forgeward
+## Group: ForeverLevelAI
+## IconTexture: Interface\AddOns\ForeverLevelAI\Media\Forgeward
+## Notes: Spanish interface for Forgeward panels, routes and notifications.
+## Notes-esES: Textos en español para los paneles, las rutas y los avisos de Forgeward.
+## Notes-esMX: Textos en español para los paneles, las rutas y los avisos de Forgeward.
+## Author: Forgeward Contributors
+## Version: 0.1.0
+## LoadOnDemand: 1
+## OptionalDeps: ForeverLevelAI
+
+Locale.lua
