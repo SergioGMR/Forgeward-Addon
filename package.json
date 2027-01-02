@@ -13,6 +13,6 @@
     "test": "node scripts/release.mjs && node scripts/verify-addon-v5.mjs"
   },
   "devDependencies": {
-    "fflate": "0.8.2"
+    "fflate": "0.8.3"
   }
 }
